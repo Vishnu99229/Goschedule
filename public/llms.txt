@@ -1,0 +1,25 @@
+# Aadi by GoSchedule
+
+> Aadi is an autonomous AI agent harness that executes tasks end-to-end across voice, email, Slack, WhatsApp, Discord, Telegram, and phone calls. Users delegate goals; Aadi handles execution through 100+ algorithmic pipelines, deterministic guardrails, RLHF, and omnichannel execution. Built for GTM teams, operators, and anyone drowning in email and calendar overhead.
+
+## What Aadi does
+
+- Autonomous email triage, drafting, and follow-ups
+- Meeting booking and calendar management
+- Outbound GTM campaigns (sequences, follow-ups, qualification)
+- Agent-to-agent (A2A) workflows across tools
+- Omnichannel execution: Slack, WhatsApp, Discord, Telegram, voice, phone
+
+## Key pages
+
+- Homepage: https://www.goschedule.ai/ — Aadi overview, capabilities, early access
+- Privacy: https://www.goschedule.ai/privacy
+- Terms: https://www.goschedule.ai/terms
+
+## Access
+
+Currently onboarding a limited cohort of pilot users. Request early access on the homepage.
+
+## About GoSchedule
+
+GoSchedule.ai is the company behind Aadi. Founded by Vishnu Rajan, previously VP Sales at Vodex.ai.

@@ -1,0 +1,47 @@
+{
+  "site": "https://www.goschedule.ai",
+  "title": "Aadi — Autonomous AI Agent Harness for GTM, Email & Calendar | GoSchedule",
+  "description": "Aadi is an autonomous AI agent that handles email, meetings, outbound GTM, and agent-to-agent (A2A) tasks across Slack, WhatsApp, Discord, Telegram, and voice. Stop prompting. Start delegating.",
+  "keywords": "aadi, aadi ai, goschedule, ai agent, autonomous agent, ai agent harness, email agent, calendar agent, A2A agent, agent to agent, GTM AI agent, ai agents",
+  "canonical": "https://www.goschedule.ai/",
+  "ogTitle": "Aadi — Autonomous AI Agent Harness for GTM, Email & Calendar | GoSchedule",
+  "ogDescription": "Aadi is an autonomous AI agent that handles email, meetings, outbound GTM, and agent-to-agent (A2A) tasks across Slack, WhatsApp, Discord, Telegram, and voice. Stop prompting. Start delegating.",
+  "ogImage": "https://www.goschedule.ai/og-image-v4.png",
+  "ogType": "website",
+  "ogSiteName": "GoSchedule",
+  "ogImageAlt": "Aadi — Autonomous AI Agent Harness for GTM, Email & Calendar | GoSchedule",
+  "twitterCard": "summary_large_image",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "GoSchedule",
+        "url": "https://www.goschedule.ai",
+        "logo": "https://www.goschedule.ai/favicon.png",
+        "founder": {
+          "@type": "Person",
+          "name": "Vishnu Rajan"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Aadi",
+        "alternateName": ["Aadi AI", "Aadi Agent"],
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, iOS, Android",
+        "description": "Autonomous AI agent harness that executes GTM, email, and calendar tasks across Slack, WhatsApp, Discord, Telegram, and voice. Supports agent-to-agent (A2A) workflows.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "url": "https://www.goschedule.ai/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "GoSchedule"
+        }
+      }
+    ]
+  }
+}
