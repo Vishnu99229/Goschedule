@@ -1,95 +1,20 @@
 {
   "redirects": [
     {
-      "source": "/index.html",
-      "destination": "/",
-      "permanent": true
+      "source": "/privacy-policy",
+      "destination": "/privacy",
+      "statusCode": 301
     },
     {
-      "source": "/html/aboutus.html",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/html/index.html",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/html/:path*",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/replykaro.html",
-      "destination": "/work/replykaro",
-      "permanent": true
-    },
-    {
-      "source": "/orlena.html",
-      "destination": "/work",
-      "permanent": true
-    },
-    {
-      "source": "/orlena",
-      "destination": "/work",
-      "permanent": true
-    },
-    {
-      "source": "/waitlist",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/waitlist.html",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/products/replykaro",
-      "destination": "/work/replykaro",
-      "permanent": true
-    },
-    {
-      "source": "/products/resound",
-      "destination": "/work",
-      "permanent": true
-    },
-    {
-      "source": "/work/resound",
-      "destination": "/work",
-      "permanent": true
-    },
-    {
-      "source": "/docs/resound",
-      "destination": "/docs",
-      "permanent": true
-    },
-    {
-      "source": "/products/fde-services",
-      "destination": "/engagements",
-      "permanent": true
-    },
-    {
-      "source": "/products/free-setup",
-      "destination": "/engagements",
-      "permanent": true
-    },
-    {
-      "source": "/products/morning-brief",
-      "destination": "/work",
-      "permanent": true
-    },
-    {
-      "source": "/products/:path*",
-      "destination": "/work",
-      "permanent": true
-    },
-    {
-      "source": "/case-studies/cafe-muziris",
-      "destination": "/work",
-      "permanent": true
+      "source": "/terms-and-conditions",
+      "destination": "/terms",
+      "statusCode": 301
     }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/((?!api/|llms\\.txt$|robots\\.txt$|sitemap\\.xml$|410\\.html$).*)",
+      "destination": "/index.html"
+    }
+  ]
 }

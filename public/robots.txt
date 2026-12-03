@@ -1,19 +1,36 @@
 User-agent: *
 Allow: /
+Disallow: /work
+Disallow: /blog
+Disallow: /docs
+Disallow: /about
+Disallow: /engagements
+Disallow: /privacy-policy
+Disallow: /terms-and-conditions
+Disallow: /dev/poses
 
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
 
-User-agent: CCBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
+User-agent: Claude-Web
+Allow: /
 
 User-agent: anthropic-ai
-Disallow: /
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 Sitemap: https://www.goschedule.ai/sitemap.xml
