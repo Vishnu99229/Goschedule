@@ -2,19 +2,44 @@
  * Edge middleware.
  *
  * - /api/* → 404 (legacy voice APIs removed)
- * - Old marketing URLs → 410 Gone (Vercel vercel.json cannot emit 410;
+ * - Old marketing / alias URLs → 410 Gone (Vercel vercel.json cannot emit 410;
  *   redirects only support 301/302/303/307/308)
  */
 
 const GONE_EXACT = new Set([
+  // Former live pages
   '/work',
   '/blog',
   '/docs',
   '/about',
   '/engagements',
+  // Former product / portfolio trees
+  '/products',
+  '/case-studies',
+  '/customers',
+  '/html',
+  // Former aliases from vercel.json redirects
+  '/replykaro.html',
+  '/orlena.html',
+  '/orlena',
+  '/waitlist',
+  '/waitlist.html',
+  '/index.html',
+  // Common SEO landmines
+  '/pricing',
+  '/features',
+  '/sitemap-old.xml',
 ])
 
-const GONE_PREFIXES = ['/work/', '/blog/', '/docs/'] as const
+const GONE_PREFIXES = [
+  '/work/',
+  '/blog/',
+  '/docs/',
+  '/products/',
+  '/case-studies/',
+  '/customers/',
+  '/html/',
+] as const
 
 const GONE_HTML = `<!doctype html>
 <html lang="en">
@@ -80,5 +105,22 @@ export const config = {
     '/docs/:path*',
     '/about',
     '/engagements',
+    '/products',
+    '/products/:path*',
+    '/case-studies',
+    '/case-studies/:path*',
+    '/customers',
+    '/customers/:path*',
+    '/html',
+    '/html/:path*',
+    '/pricing',
+    '/features',
+    '/waitlist',
+    '/waitlist.html',
+    '/replykaro.html',
+    '/orlena.html',
+    '/orlena',
+    '/index.html',
+    '/sitemap-old.xml',
   ],
 }

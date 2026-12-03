@@ -1,12 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /work
-Disallow: /blog
-Disallow: /docs
-Disallow: /about
-Disallow: /engagements
-Disallow: /privacy-policy
-Disallow: /terms-and-conditions
 Disallow: /dev/poses
 
 User-agent: GPTBot
